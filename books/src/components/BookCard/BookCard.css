@@ -1,0 +1,31 @@
+.book-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 24px;
+  cursor: pointer;
+}
+
+.book-card:hover {
+  border-color: #999;
+  background: #f8f9fa;
+}
+
+.book-card h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.author {
+  color: #c0392b;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  color: #555;
+  font-size: 15px;
+  margin-top: 16px;
+}
